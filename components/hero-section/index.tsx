@@ -1,5 +1,4 @@
 /* eslint-disable @next/next/no-img-element */
-import { Send } from "lucide-react";
 import { FaInstagram } from "react-icons/fa";
 
 export function HeroSection() {
@@ -31,7 +30,7 @@ export function HeroSection() {
 
           {/* Hero Images */}
           <div className="flex justify-center items-end gap-2 sm:gap-4 mb-8 lg:mb-12">
-            <div className="w-24 h-32 sm:w-32 sm:h-44 lg:w-40 lg:h-52 rounded-2xl overflow-hidden border-2 border-primary/30 rotate-[-6deg] shadow-lg shadow-primary/20">
+            <div className="w-24 h-32 sm:w-32 sm:h-44 lg:w-40 lg:h-52 rounded-2xl overflow-hidden border-2 border-primary/30 -rotate-6 shadow-lg shadow-primary/20">
               <img
                 src="https://res.cloudinary.com/du153mzwk/image/upload/v1768573683/Rectangle_9_kt6g6y.png"
                 alt="Developer portrait 1"
@@ -49,7 +48,7 @@ export function HeroSection() {
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="w-24 h-32 sm:w-32 sm:h-44 lg:w-40 lg:h-52 rounded-2xl overflow-hidden border-2 border-primary/30 rotate-[6deg] shadow-lg shadow-primary/20">
+            <div className="w-24 h-32 sm:w-32 sm:h-44 lg:w-40 lg:h-52 rounded-2xl overflow-hidden border-2 border-primary/30 rotate-6 shadow-lg shadow-primary/20">
               <img
                 src="https://res.cloudinary.com/du153mzwk/image/upload/v1768573672/Rectangle_9_1_a9lm0z.png"
                 alt="Developer portrait 3"
@@ -61,14 +60,14 @@ export function HeroSection() {
           </div>
 
           <div className="flex justify-center">
-            <button
+            <a
               href="https://www.instagram.com/therealsurd_?igsh=MTA0OW1obW12YTFlMQ%3D%3D&utm_source=qr"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 p-3 bg-transparent border border-white text-primary hover:bg-linear-to-r hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 hover:text-white hover:border-transparent w-fit rounded-lg transition-all duration-300"
             >
               Hire Me <FaInstagram />
-            </button>
+            </a>
           </div>
         </div>
       </div>

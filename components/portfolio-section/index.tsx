@@ -1,5 +1,4 @@
 /* eslint-disable @next/next/no-img-element */
-import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Github, ExternalLink } from "lucide-react";
 import { BsArrowReturnRight } from "react-icons/bs";
@@ -124,10 +123,7 @@ export function PortfolioSection() {
         </div>
 
         <div className="flex justify-center mt-12">
-          <Button
-            variant="outline"
-            className="border-primary text-primary hover:bg-primary hover:text-primary-foreground px-8 bg-transparent"
-          >
+          <Button className="border border-primary text-primary hover:bg-primary hover:text-primary-foreground px-8 bg-transparent">
             Load More Project
           </Button>
         </div>

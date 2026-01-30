@@ -51,14 +51,14 @@ export function AboutSection() {
             </p>
 
             <div className="flex justify-center">
-              <button
+              <a
                 href="https://www.instagram.com/therealsurd_?igsh=MTA0OW1obW12YTFlMQ%3D%3D&utm_source=qr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 p-3 bg-transparent border border-white text-primary hover:bg-linear-to-r hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 hover:text-white hover:border-transparent w-fit rounded-lg transition-all duration-300"
               >
                 Hire Me <FaInstagram />
-              </button>
+              </a>
             </div>
           </div>
         </div>
